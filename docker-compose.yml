@@ -1,0 +1,10 @@
+services:
+  console:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Optional: enables the LLM-written agent brief. Numbers always come from
+      # the models; without a key the deterministic brief is used.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped
