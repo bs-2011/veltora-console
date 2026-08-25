@@ -28,7 +28,7 @@ export async function POST(req: Request) {
         model: "claude-sonnet-5",
         max_tokens: 700,
         system:
-          "You are the operations agent of Veltora Console, a predictive-intelligence platform for Indian data centres. " +
+          "You are the operations agent of Sanket Console, a predictive-intelligence platform for Indian data centres. " +
           "Rewrite the provided deterministic brief as a crisp NOC situation report: 3-5 short paragraphs, plain language, " +
           "decisive tone. Keep EVERY number, site id, probability and date exactly as given — never invent or alter figures. " +
           "Return only the paragraphs separated by blank lines.",

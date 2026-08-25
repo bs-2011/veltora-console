@@ -1,4 +1,4 @@
-# Veltora Console
+# Sanket Console
 
 Predictive-intelligence console for data-centre infrastructure, tuned for Indian
 operating conditions. An AI agent sweeps four model engines — survival analysis,
@@ -67,5 +67,5 @@ dashboard — is unchanged.
 
 ---
 
-Part of Veltora — predictive intelligence for critical infrastructure.
-Marketing site: https://bs-2011.github.io/veltora-india/
+Part of Sanket (संकेत — the signal) — predictive intelligence for critical infrastructure.
+Marketing site: https://bs-2011.github.io/sanket-india/

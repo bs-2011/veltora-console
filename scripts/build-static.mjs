@@ -23,7 +23,7 @@ try {
       ...process.env,
       NEXT_OUTPUT: "export",
       NEXT_PUBLIC_STATIC: "1",
-      NEXT_PUBLIC_BASE_PATH: process.env.NEXT_PUBLIC_BASE_PATH ?? "/veltora-console",
+      NEXT_PUBLIC_BASE_PATH: process.env.NEXT_PUBLIC_BASE_PATH ?? "/sanket-console",
     },
   });
 } finally {

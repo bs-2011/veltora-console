@@ -38,7 +38,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <div className="topbar">
         <div className="wrap topbar-in">
           <Link className="wordmark" href="/">
-            <b>VELTORA</b>
+            <b>SANKET</b>
             <span className="sub">CONSOLE</span>
           </Link>
           <span className="badge-demo">DEMO ESTATE · SIMULATED TELEMETRY</span>

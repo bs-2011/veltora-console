@@ -1,4 +1,4 @@
-/* Veltora Console — dark control-room theme (deliberate single-theme product UI).
+/* Sanket Console — dark control-room theme (deliberate single-theme product UI).
    Chart palette validated (dataviz six checks) against surface #1e1a16. */
 
 :root{
@@ -23,9 +23,9 @@
   --serious: #ec835a;
   --critical: #d03b3b;
 
-  --font-display: "Saira Semi Condensed", "Arial Narrow", sans-serif;
-  --font-body: "Hanken Grotesk", "Segoe UI", sans-serif;
-  --font-mono: "Martian Mono", Consolas, monospace;
+  --font-display: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Geist Mono", Consolas, monospace;
 }
 
 *{ margin:0; padding:0; box-sizing:border-box; }
